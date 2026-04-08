@@ -1,0 +1,41 @@
+{
+  "name": "@thiagoprazeres/pix-static-brcode",
+  "version": "1.0.1",
+  "description": "Generate, parse and validate Brazilian Pix static BR Code (EMV QRCPS-MPM) — zero runtime dependencies",
+  "keywords": ["pix", "brcode", "qrcode", "emv", "bacen", "brazil", "fintech", "crc16"],
+  "author": "Thiago Prazeres <thiago@cafeina.dev>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiagoprazeres/pix-static-brcode.git"
+  },
+  "homepage": "https://github.com/thiagoprazeres/pix-static-brcode#readme",
+  "bugs": { "url": "https://github.com/thiagoprazeres/pix-static-brcode/issues" },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}
