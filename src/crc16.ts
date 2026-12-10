@@ -1,7 +1,7 @@
 export function crc16(data: string): string {
   let crc = 0xffff;
-  for (let i = 0; i < data.length; i++) {
-    crc ^= data.charCodeAt(i) << 8;
+  for (const byte of new TextEncoder().encode(data)) {
+    crc ^= byte << 8;
     for (let j = 0; j < 8; j++) {
       if (crc & 0x8000) {
         crc = (crc << 1) ^ 0x1021;
