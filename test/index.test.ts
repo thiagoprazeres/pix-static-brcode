@@ -273,6 +273,16 @@ describe('Brazilian municipalities', () => {
     });
   });
 
+  it('round-trips a municipality whose name is truncated at a space', () => {
+    const receiverCity = 'Águas de Santa Bárbara';
+    const projected = projectCity(receiverCity);
+
+    expect(projected).toBe('AGUAS DE SANTA');
+    expect(projectCity(projected)).toBe(projected);
+    expect(BRAZILIAN_RECEIVER_CITIES).toContain(projected);
+    expect(parseStaticBrCode(generateStaticBrCode({ ...BASE, receiverCity })).receiverCity).toBe(projected);
+  });
+
   it('ships projected receiver cities for Pix field 60', () => {
     expect(BRAZILIAN_RECEIVER_CITIES).toContain('SAO PAULO');
     expect(BRAZILIAN_RECEIVER_CITIES).toContain('ALMIRANTE TAMAN');

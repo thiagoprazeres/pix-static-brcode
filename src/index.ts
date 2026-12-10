@@ -108,6 +108,7 @@ export function projectCity(city: string): string {
     .replace(ALPHANUMERIC_SPACE, '')
     .trim()
     .substring(0, BR_CODE_LIMITS.receiverCity)
+    .trimEnd()
     .toUpperCase();
 }
 

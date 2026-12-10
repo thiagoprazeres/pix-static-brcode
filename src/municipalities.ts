@@ -417,7 +417,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3500550",
     uf: "SP",
     name: "Águas de Santa Bárbara",
-    receiverCity: "AGUAS DE SANTA "
+    receiverCity: "AGUAS DE SANTA"
   },
   {
     code: "3500600",
@@ -867,13 +867,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2100436",
     uf: "MA",
     name: "Alto Alegre do Maranhão",
-    receiverCity: "ALTO ALEGRE DO "
+    receiverCity: "ALTO ALEGRE DO"
   },
   {
     code: "2100477",
     uf: "MA",
     name: "Alto Alegre do Pindaré",
-    receiverCity: "ALTO ALEGRE DO "
+    receiverCity: "ALTO ALEGRE DO"
   },
   {
     code: "1100379",
@@ -2967,7 +2967,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3105509",
     uf: "MG",
     name: "Barão do Monte Alto",
-    receiverCity: "BARAO DO MONTE "
+    receiverCity: "BARAO DO MONTE"
   },
   {
     code: "4301750",
@@ -3075,7 +3075,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2501609",
     uf: "PB",
     name: "Barra de Santa Rosa",
-    receiverCity: "BARRA DE SANTA "
+    receiverCity: "BARRA DE SANTA"
   },
   {
     code: "2501575",
@@ -3087,7 +3087,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2700508",
     uf: "AL",
     name: "Barra de Santo Antônio",
-    receiverCity: "BARRA DE SANTO "
+    receiverCity: "BARRA DE SANTO"
   },
   {
     code: "3200904",
@@ -3513,7 +3513,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2502003",
     uf: "PB",
     name: "Belém do Brejo do Cruz",
-    receiverCity: "BELEM DO BREJO "
+    receiverCity: "BELEM DO BREJO"
   },
   {
     code: "2201572",
@@ -3855,7 +3855,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4103040",
     uf: "PR",
     name: "Boa Ventura de São Roque",
-    receiverCity: "BOA VENTURA DE "
+    receiverCity: "BOA VENTURA DE"
   },
   {
     code: "2302404",
@@ -4239,13 +4239,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3507159",
     uf: "SP",
     name: "Bom Sucesso de Itararé",
-    receiverCity: "BOM SUCESSO DE "
+    receiverCity: "BOM SUCESSO DE"
   },
   {
     code: "4103222",
     uf: "PR",
     name: "Bom Sucesso do Sul",
-    receiverCity: "BOM SUCESSO DO "
+    receiverCity: "BOM SUCESSO DO"
   },
   {
     code: "4202453",
@@ -4515,19 +4515,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3108552",
     uf: "MG",
     name: "Brasilândia de Minas",
-    receiverCity: "BRASILANDIA DE "
+    receiverCity: "BRASILANDIA DE"
   },
   {
     code: "4103370",
     uf: "PR",
     name: "Brasilândia do Sul",
-    receiverCity: "BRASILANDIA DO "
+    receiverCity: "BRASILANDIA DO"
   },
   {
     code: "1703602",
     uf: "TO",
     name: "Brasilândia do Tocantins",
-    receiverCity: "BRASILANDIA DO "
+    receiverCity: "BRASILANDIA DO"
   },
   {
     code: "1200104",
@@ -4629,7 +4629,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2602605",
     uf: "PE",
     name: "Brejo da Madre de Deus",
-    receiverCity: "BREJO DA MADRE "
+    receiverCity: "BREJO DA MADRE"
   },
   {
     code: "2102150",
@@ -5331,7 +5331,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2401909",
     uf: "RN",
     name: "Caiçara do Rio do Vento",
-    receiverCity: "CAICARA DO RIO "
+    receiverCity: "CAICARA DO RIO"
   },
   {
     code: "2402006",
@@ -5619,7 +5619,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2603504",
     uf: "PE",
     name: "Camocim de São Félix",
-    receiverCity: "CAMOCIM DE SAO "
+    receiverCity: "CAMOCIM DE SAO"
   },
   {
     code: "3110806",
@@ -5697,7 +5697,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4104006",
     uf: "PR",
     name: "Campina Grande do Sul",
-    receiverCity: "CAMPINA GRANDE "
+    receiverCity: "CAMPINA GRANDE"
   },
   {
     code: "3111101",
@@ -5871,13 +5871,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2202174",
     uf: "PI",
     name: "Campo Largo do Piauí",
-    receiverCity: "CAMPO LARGO DO "
+    receiverCity: "CAMPO LARGO DO"
   },
   {
     code: "5204854",
     uf: "GO",
     name: "Campo Limpo de Goiás",
-    receiverCity: "CAMPO LIMPO DE "
+    receiverCity: "CAMPO LIMPO DE"
   },
   {
     code: "3509601",
@@ -6219,7 +6219,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2801207",
     uf: "SE",
     name: "Canindé de São Francisco",
-    receiverCity: "CANINDE DE SAO "
+    receiverCity: "CANINDE DE SAO"
   },
   {
     code: "3510153",
@@ -6381,7 +6381,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2906857",
     uf: "BA",
     name: "Capela do Alto Alegre",
-    receiverCity: "CAPELA DO ALTO "
+    receiverCity: "CAPELA DO ALTO"
   },
   {
     code: "3112208",
@@ -6873,7 +6873,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2603926",
     uf: "PE",
     name: "Carnaubeira da Penha",
-    receiverCity: "CARNAUBEIRA DA "
+    receiverCity: "CARNAUBEIRA DA"
   },
   {
     code: "3114550",
@@ -7137,7 +7137,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3115409",
     uf: "MG",
     name: "Catas Altas da Noruega",
-    receiverCity: "CATAS ALTAS DA "
+    receiverCity: "CATAS ALTAS DA"
   },
   {
     code: "2604205",
@@ -7359,7 +7359,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2103174",
     uf: "MA",
     name: "Centro Novo do Maranhão",
-    receiverCity: "CENTRO NOVO DO "
+    receiverCity: "CENTRO NOVO DO"
   },
   {
     code: "1100056",
@@ -8493,7 +8493,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3119708",
     uf: "MG",
     name: "Coronel Xavier Chaves",
-    receiverCity: "CORONEL XAVIER "
+    receiverCity: "CORONEL XAVIER"
   },
   {
     code: "3119807",
@@ -8505,7 +8505,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3119906",
     uf: "MG",
     name: "Córrego do Bom Jesus",
-    receiverCity: "CORREGO DO BOM "
+    receiverCity: "CORREGO DO BOM"
   },
   {
     code: "5205703",
@@ -9111,7 +9111,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2203271",
     uf: "PI",
     name: "Curral Novo do Piauí",
-    receiverCity: "CURRAL NOVO DO "
+    receiverCity: "CURRAL NOVO DO"
   },
   {
     code: "2505303",
@@ -9471,13 +9471,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5208301",
     uf: "GO",
     name: "Divinópolis de Goiás",
-    receiverCity: "DIVINOPOLIS DE "
+    receiverCity: "DIVINOPOLIS DE"
   },
   {
     code: "1707108",
     uf: "TO",
     name: "Divinópolis do Tocantins",
-    receiverCity: "DIVINOPOLIS DO "
+    receiverCity: "DIVINOPOLIS DO"
   },
   {
     code: "3122355",
@@ -9525,13 +9525,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5003488",
     uf: "MS",
     name: "Dois Irmãos do Buriti",
-    receiverCity: "DOIS IRMAOS DO "
+    receiverCity: "DOIS IRMAOS DO"
   },
   {
     code: "1707207",
     uf: "TO",
     name: "Dois Irmãos do Tocantins",
-    receiverCity: "DOIS IRMAOS DO "
+    receiverCity: "DOIS IRMAOS DO"
   },
   {
     code: "4306452",
@@ -10245,19 +10245,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3124401",
     uf: "MG",
     name: "Espírito Santo do Dourado",
-    receiverCity: "ESPIRITO SANTO "
+    receiverCity: "ESPIRITO SANTO"
   },
   {
     code: "3515186",
     uf: "SP",
     name: "Espírito Santo do Pinhal",
-    receiverCity: "ESPIRITO SANTO "
+    receiverCity: "ESPIRITO SANTO"
   },
   {
     code: "3515194",
     uf: "SP",
     name: "Espírito Santo do Turvo",
-    receiverCity: "ESPIRITO SANTO "
+    receiverCity: "ESPIRITO SANTO"
   },
   {
     code: "2910602",
@@ -10959,7 +10959,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2911105",
     uf: "BA",
     name: "Formosa do Rio Preto",
-    receiverCity: "FORMOSA DO RIO "
+    receiverCity: "FORMOSA DO RIO"
   },
   {
     code: "4205431",
@@ -11680,12 +11680,6 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     uf: "RN",
     name: "Governador Dix-Sept Rosado",
     receiverCity: "GOVERNADOR DIXS"
-  },
-  {
-    code: "2104552",
-    uf: "MA",
-    name: "Governador Edison Lobão",
-    receiverCity: "GOVERNADOR EDIS"
   },
   {
     code: "2104602",
@@ -14079,7 +14073,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3132800",
     uf: "MG",
     name: "Itambé do Mato Dentro",
-    receiverCity: "ITAMBE DO MATO "
+    receiverCity: "ITAMBE DO MATO"
   },
   {
     code: "3132909",
@@ -14193,7 +14187,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3522208",
     uf: "SP",
     name: "Itapecerica da Serra",
-    receiverCity: "ITAPECERICA DA "
+    receiverCity: "ITAPECERICA DA"
   },
   {
     code: "2105401",
@@ -15693,7 +15687,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3136520",
     uf: "MG",
     name: "José Gonçalves de Minas",
-    receiverCity: "JOSE GONCALVES "
+    receiverCity: "JOSE GONCALVES"
   },
   {
     code: "3136553",
@@ -16167,7 +16161,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2205565",
     uf: "PI",
     name: "Lagoa do Barro do Piauí",
-    receiverCity: "LAGOA DO BARRO "
+    receiverCity: "LAGOA DO BARRO"
   },
   {
     code: "2608453",
@@ -16221,7 +16215,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4311270",
     uf: "RS",
     name: "Lagoa dos Três Cantos",
-    receiverCity: "LAGOA DOS TRES "
+    receiverCity: "LAGOA DOS TRES"
   },
   {
     code: "3137403",
@@ -16491,7 +16485,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4113304",
     uf: "PR",
     name: "Laranjeiras do Sul",
-    receiverCity: "LARANJEIRAS DO "
+    receiverCity: "LARANJEIRAS DO"
   },
   {
     code: "3138104",
@@ -18195,7 +18189,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "1712801",
     uf: "TO",
     name: "Maurilândia do Tocantins",
-    receiverCity: "MAURILANDIA DO "
+    receiverCity: "MAURILANDIA DO"
   },
   {
     code: "2308104",
@@ -18213,7 +18207,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4312203",
     uf: "RS",
     name: "Maximiliano de Almeida",
-    receiverCity: "MAXIMILIANO DE "
+    receiverCity: "MAXIMILIANO DE"
   },
   {
     code: "1600402",
@@ -18957,13 +18951,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3143203",
     uf: "MG",
     name: "Monte Santo de Minas",
-    receiverCity: "MONTE SANTO DE "
+    receiverCity: "MONTE SANTO DE"
   },
   {
     code: "1713700",
     uf: "TO",
     name: "Monte Santo do Tocantins",
-    receiverCity: "MONTE SANTO DO "
+    receiverCity: "MONTE SANTO DO"
   },
   {
     code: "3143401",
@@ -19041,7 +19035,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3143500",
     uf: "MG",
     name: "Morada Nova de Minas",
-    receiverCity: "MORADA NOVA DE "
+    receiverCity: "MORADA NOVA DE"
   },
   {
     code: "2308807",
@@ -19113,7 +19107,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5213855",
     uf: "GO",
     name: "Morro Agudo de Goiás",
-    receiverCity: "MORRO AGUDO DE "
+    receiverCity: "MORRO AGUDO DE"
   },
   {
     code: "2206654",
@@ -19917,19 +19911,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "1504950",
     uf: "PA",
     name: "Nova Esperança do Piriá",
-    receiverCity: "NOVA ESPERANCA "
+    receiverCity: "NOVA ESPERANCA"
   },
   {
     code: "4116950",
     uf: "PR",
     name: "Nova Esperança do Sudoeste",
-    receiverCity: "NOVA ESPERANCA "
+    receiverCity: "NOVA ESPERANCA"
   },
   {
     code: "4313037",
     uf: "RS",
     name: "Nova Esperança do Sul",
-    receiverCity: "NOVA ESPERANCA "
+    receiverCity: "NOVA ESPERANCA"
   },
   {
     code: "3532900",
@@ -20007,7 +20001,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5214879",
     uf: "GO",
     name: "Nova Iguaçu de Goiás",
-    receiverCity: "NOVA IGUACU DE "
+    receiverCity: "NOVA IGUACU DE"
   },
   {
     code: "3533205",
@@ -20151,13 +20145,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2107357",
     uf: "MA",
     name: "Nova Olinda do Maranhão",
-    receiverCity: "NOVA OLINDA DO "
+    receiverCity: "NOVA OLINDA DO"
   },
   {
     code: "1303106",
     uf: "AM",
     name: "Nova Olinda do Norte",
-    receiverCity: "NOVA OLINDA DO "
+    receiverCity: "NOVA OLINDA DO"
   },
   {
     code: "4313086",
@@ -20445,19 +20439,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5106273",
     uf: "MT",
     name: "Novo Horizonte do Norte",
-    receiverCity: "NOVO HORIZONTE "
+    receiverCity: "NOVO HORIZONTE"
   },
   {
     code: "1100502",
     uf: "RO",
     name: "Novo Horizonte do Oeste",
-    receiverCity: "NOVO HORIZONTE "
+    receiverCity: "NOVO HORIZONTE"
   },
   {
     code: "5006259",
     uf: "MS",
     name: "Novo Horizonte do Sul",
-    receiverCity: "NOVO HORIZONTE "
+    receiverCity: "NOVO HORIZONTE"
   },
   {
     code: "4117297",
@@ -20631,13 +20625,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2107407",
     uf: "MA",
     name: "Olho d'Água das Cunhãs",
-    receiverCity: "OLHO DAGUA DAS "
+    receiverCity: "OLHO DAGUA DAS"
   },
   {
     code: "2705705",
     uf: "AL",
     name: "Olho d'Água das Flores",
-    receiverCity: "OLHO DAGUA DAS "
+    receiverCity: "OLHO DAGUA DAS"
   },
   {
     code: "2408409",
@@ -20691,7 +20685,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2107456",
     uf: "MA",
     name: "Olinda Nova do Maranhão",
-    receiverCity: "OLINDA NOVA DO "
+    receiverCity: "OLINDA NOVA DO"
   },
   {
     code: "2923100",
@@ -22683,7 +22677,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3150307",
     uf: "MG",
     name: "Piedade do Rio Grande",
-    receiverCity: "PIEDADE DO RIO "
+    receiverCity: "PIEDADE DO RIO"
   },
   {
     code: "3150406",
@@ -22767,7 +22761,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "1101468",
     uf: "RO",
     name: "Pimenteiras do Oeste",
-    receiverCity: "PIMENTEIRAS DO "
+    receiverCity: "PIMENTEIRAS DO"
   },
   {
     code: "2924504",
@@ -22893,7 +22887,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4314498",
     uf: "RS",
     name: "Pinheirinho do Vale",
-    receiverCity: "PINHEIRINHO DO "
+    receiverCity: "PINHEIRINHO DO"
   },
   {
     code: "2108603",
@@ -25098,6 +25092,12 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     receiverCity: "RIBEIRAOZINHO"
   },
   {
+    code: "2104552",
+    uf: "MA",
+    name: "Ribeirãozinho do Maranhão",
+    receiverCity: "RIBEIRAOZINHO D"
+  },
+  {
     code: "2208908",
     uf: "PI",
     name: "Ribeiro Gonçalves",
@@ -25887,7 +25887,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2513109",
     uf: "PB",
     name: "Salgado de São Félix",
-    receiverCity: "SALGADO DE SAO "
+    receiverCity: "SALGADO DE SAO"
   },
   {
     code: "4122800",
@@ -26205,7 +26205,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4316758",
     uf: "RS",
     name: "Santa Clara do Sul",
-    receiverCity: "SANTA CLARA DO "
+    receiverCity: "SANTA CLARA DO"
   },
   {
     code: "2513208",
@@ -26259,7 +26259,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3546306",
     uf: "SP",
     name: "Santa Cruz das Palmeiras",
-    receiverCity: "SANTA CRUZ DAS "
+    receiverCity: "SANTA CRUZ DAS"
   },
   {
     code: "5219209",
@@ -26331,13 +26331,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2209153",
     uf: "PI",
     name: "Santa Cruz dos Milagres",
-    receiverCity: "SANTA CRUZ DOS "
+    receiverCity: "SANTA CRUZ DOS"
   },
   {
     code: "3157500",
     uf: "MG",
     name: "Santa Efigênia de Minas",
-    receiverCity: "SANTA EFIGENIA "
+    receiverCity: "SANTA EFIGENIA"
   },
   {
     code: "3546504",
@@ -26391,7 +26391,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2109759",
     uf: "MA",
     name: "Santa Filomena do Maranhão",
-    receiverCity: "SANTA FILOMENA "
+    receiverCity: "SANTA FILOMENA"
   },
   {
     code: "3546702",
@@ -26559,25 +26559,25 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2806305",
     uf: "SE",
     name: "Santa Luzia do Itanhy",
-    receiverCity: "SANTA LUZIA DO "
+    receiverCity: "SANTA LUZIA DO"
   },
   {
     code: "2707909",
     uf: "AL",
     name: "Santa Luzia do Norte",
-    receiverCity: "SANTA LUZIA DO "
+    receiverCity: "SANTA LUZIA DO"
   },
   {
     code: "1506559",
     uf: "PA",
     name: "Santa Luzia do Pará",
-    receiverCity: "SANTA LUZIA DO "
+    receiverCity: "SANTA LUZIA DO"
   },
   {
     code: "2110039",
     uf: "MA",
     name: "Santa Luzia do Paruá",
-    receiverCity: "SANTA LUZIA DO "
+    receiverCity: "SANTA LUZIA DO"
   },
   {
     code: "3157906",
@@ -26607,19 +26607,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2612604",
     uf: "PE",
     name: "Santa Maria da Boa Vista",
-    receiverCity: "SANTA MARIA DA "
+    receiverCity: "SANTA MARIA DA"
   },
   {
     code: "3547007",
     uf: "SP",
     name: "Santa Maria da Serra",
-    receiverCity: "SANTA MARIA DA "
+    receiverCity: "SANTA MARIA DA"
   },
   {
     code: "2928109",
     uf: "BA",
     name: "Santa Maria da Vitória",
-    receiverCity: "SANTA MARIA DA "
+    receiverCity: "SANTA MARIA DA"
   },
   {
     code: "1506583",
@@ -26631,55 +26631,55 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3158003",
     uf: "MG",
     name: "Santa Maria de Itabira",
-    receiverCity: "SANTA MARIA DE "
+    receiverCity: "SANTA MARIA DE"
   },
   {
     code: "3204559",
     uf: "ES",
     name: "Santa Maria de Jetibá",
-    receiverCity: "SANTA MARIA DE "
+    receiverCity: "SANTA MARIA DE"
   },
   {
     code: "2612703",
     uf: "PE",
     name: "Santa Maria do Cambucá",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "4316956",
     uf: "RS",
     name: "Santa Maria do Herval",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "4123857",
     uf: "PR",
     name: "Santa Maria do Oeste",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "1506609",
     uf: "PA",
     name: "Santa Maria do Pará",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "3158102",
     uf: "MG",
     name: "Santa Maria do Salto",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "3158201",
     uf: "MG",
     name: "Santa Maria do Suaçuí",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "1718881",
     uf: "TO",
     name: "Santa Maria do Tocantins",
-    receiverCity: "SANTA MARIA DO "
+    receiverCity: "SANTA MARIA DO"
   },
   {
     code: "3304607",
@@ -26715,7 +26715,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2110104",
     uf: "MA",
     name: "Santa Quitéria do Maranhão",
-    receiverCity: "SANTA QUITERIA "
+    receiverCity: "SANTA QUITERIA"
   },
   {
     code: "2110203",
@@ -26997,7 +26997,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4317004",
     uf: "RS",
     name: "Santana da Boa Vista",
-    receiverCity: "SANTANA DA BOA "
+    receiverCity: "SANTANA DA BOA"
   },
   {
     code: "3547205",
@@ -27129,7 +27129,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2806404",
     uf: "SE",
     name: "Santana do São Francisco",
-    receiverCity: "SANTANA DO SAO "
+    receiverCity: "SANTANA DO SAO"
   },
   {
     code: "2411429",
@@ -27195,7 +27195,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4215703",
     uf: "SC",
     name: "Santo Amaro da Imperatriz",
-    receiverCity: "SANTO AMARO DA "
+    receiverCity: "SANTO AMARO DA"
   },
   {
     code: "2806602",
@@ -27207,7 +27207,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2110278",
     uf: "MA",
     name: "Santo Amaro do Maranhão",
-    receiverCity: "SANTO AMARO DO "
+    receiverCity: "SANTO AMARO DO"
   },
   {
     code: "3547700",
@@ -27465,7 +27465,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4317954",
     uf: "RS",
     name: "Santo Expedito do Sul",
-    receiverCity: "SANTO EXPEDITO "
+    receiverCity: "SANTO EXPEDITO"
   },
   {
     code: "3160603",
@@ -27633,13 +27633,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "1507102",
     uf: "PA",
     name: "São Caetano de Odivelas",
-    receiverCity: "SAO CAETANO DE "
+    receiverCity: "SAO CAETANO DE"
   },
   {
     code: "3548807",
     uf: "SP",
     name: "São Caetano do Sul",
-    receiverCity: "SAO CAETANO DO "
+    receiverCity: "SAO CAETANO DO"
   },
   {
     code: "2613107",
@@ -27975,19 +27975,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "1303809",
     uf: "AM",
     name: "São Gabriel da Cachoeira",
-    receiverCity: "SAO GABRIEL DA "
+    receiverCity: "SAO GABRIEL DA"
   },
   {
     code: "3204708",
     uf: "ES",
     name: "São Gabriel da Palha",
-    receiverCity: "SAO GABRIEL DA "
+    receiverCity: "SAO GABRIEL DA"
   },
   {
     code: "5007695",
     uf: "MS",
     name: "São Gabriel do Oeste",
-    receiverCity: "SAO GABRIEL DO "
+    receiverCity: "SAO GABRIEL DO"
   },
   {
     code: "3161502",
@@ -27999,19 +27999,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3161601",
     uf: "MG",
     name: "São Geraldo da Piedade",
-    receiverCity: "SAO GERALDO DA "
+    receiverCity: "SAO GERALDO DA"
   },
   {
     code: "1507458",
     uf: "PA",
     name: "São Geraldo do Araguaia",
-    receiverCity: "SAO GERALDO DO "
+    receiverCity: "SAO GERALDO DO"
   },
   {
     code: "3161650",
     uf: "MG",
     name: "São Geraldo do Baixio",
-    receiverCity: "SAO GERALDO DO "
+    receiverCity: "SAO GERALDO DO"
   },
   {
     code: "3304904",
@@ -28023,55 +28023,55 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3161700",
     uf: "MG",
     name: "São Gonçalo do Abaeté",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "2312403",
     uf: "CE",
     name: "São Gonçalo do Amarante",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "2412005",
     uf: "RN",
     name: "São Gonçalo do Amarante",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "2209757",
     uf: "PI",
     name: "São Gonçalo do Gurguéia",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "3161809",
     uf: "MG",
     name: "São Gonçalo do Pará",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "2209807",
     uf: "PI",
     name: "São Gonçalo do Piauí",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "3161908",
     uf: "MG",
     name: "São Gonçalo do Rio Abaixo",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "3125507",
     uf: "MG",
     name: "São Gonçalo do Rio Preto",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "3162005",
     uf: "MG",
     name: "São Gonçalo do Sapucaí",
-    receiverCity: "SAO GONCALO DO "
+    receiverCity: "SAO GONCALO DO"
   },
   {
     code: "2929305",
@@ -28419,19 +28419,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3549409",
     uf: "SP",
     name: "São Joaquim da Barra",
-    receiverCity: "SAO JOAQUIM DA "
+    receiverCity: "SAO JOAQUIM DA"
   },
   {
     code: "3162922",
     uf: "MG",
     name: "São Joaquim de Bicas",
-    receiverCity: "SAO JOAQUIM DE "
+    receiverCity: "SAO JOAQUIM DE"
   },
   {
     code: "2613305",
     uf: "PE",
     name: "São Joaquim do Monte",
-    receiverCity: "SAO JOAQUIM DO "
+    receiverCity: "SAO JOAQUIM DO"
   },
   {
     code: "4318440",
@@ -29019,13 +29019,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2929404",
     uf: "BA",
     name: "São Miguel das Matas",
-    receiverCity: "SAO MIGUEL DAS "
+    receiverCity: "SAO MIGUEL DAS"
   },
   {
     code: "4319158",
     uf: "RS",
     name: "São Miguel das Missões",
-    receiverCity: "SAO MIGUEL DAS "
+    receiverCity: "SAO MIGUEL DAS"
   },
   {
     code: "2515005",
@@ -29109,13 +29109,13 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2708600",
     uf: "AL",
     name: "São Miguel dos Campos",
-    receiverCity: "SAO MIGUEL DOS "
+    receiverCity: "SAO MIGUEL DOS"
   },
   {
     code: "2708709",
     uf: "AL",
     name: "São Miguel dos Milagres",
-    receiverCity: "SAO MIGUEL DOS "
+    receiverCity: "SAO MIGUEL DOS"
   },
   {
     code: "4319208",
@@ -29517,7 +29517,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4319737",
     uf: "RS",
     name: "São Valério do Sul",
-    receiverCity: "SAO VALERIO DO "
+    receiverCity: "SAO VALERIO DO"
   },
   {
     code: "4319752",
@@ -29541,19 +29541,19 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "3165305",
     uf: "MG",
     name: "São Vicente de Minas",
-    receiverCity: "SAO VICENTE DE "
+    receiverCity: "SAO VICENTE DE"
   },
   {
     code: "2515401",
     uf: "PB",
     name: "São Vicente do Seridó",
-    receiverCity: "SAO VICENTE DO "
+    receiverCity: "SAO VICENTE DO"
   },
   {
     code: "4319802",
     uf: "RS",
     name: "São Vicente do Sul",
-    receiverCity: "SAO VICENTE DO "
+    receiverCity: "SAO VICENTE DO"
   },
   {
     code: "2111706",
@@ -30069,7 +30069,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "2413409",
     uf: "RN",
     name: "Serra Negra do Norte",
-    receiverCity: "SERRA NEGRA DO "
+    receiverCity: "SERRA NEGRA DO"
   },
   {
     code: "5107883",
@@ -31299,7 +31299,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "5221197",
     uf: "GO",
     name: "Terezópolis de Goiás",
-    receiverCity: "TEREZOPOLIS DE "
+    receiverCity: "TEREZOPOLIS DE"
   },
   {
     code: "1507961",
@@ -31701,7 +31701,7 @@ export const BRAZILIAN_MUNICIPALITIES: readonly BrazilianMunicipality[] = [
     code: "4127858",
     uf: "PR",
     name: "Três Barras do Paraná",
-    receiverCity: "TRES BARRAS DO "
+    receiverCity: "TRES BARRAS DO"
   },
   {
     code: "4321667",
@@ -33504,7 +33504,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "AGUAS DA PRATA",
   "AGUAS DE CHAPEC",
   "AGUAS DE LINDOI",
-  "AGUAS DE SANTA ",
+  "AGUAS DE SANTA",
   "AGUAS DE SAO PE",
   "AGUAS FORMOSAS",
   "AGUAS FRIAS",
@@ -33575,7 +33575,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "ALTINHO",
   "ALTINOPOLIS",
   "ALTO ALEGRE",
-  "ALTO ALEGRE DO ",
+  "ALTO ALEGRE DO",
   "ALTO ALEGRE DOS",
   "ALTO ARAGUAIA",
   "ALTO BELA VISTA",
@@ -33909,7 +33909,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BARAO DE COTEGI",
   "BARAO DE GRAJAU",
   "BARAO DE MELGAC",
-  "BARAO DO MONTE ",
+  "BARAO DO MONTE",
   "BARAO DO TRIUNF",
   "BARAUNA",
   "BARBACENA",
@@ -33925,9 +33925,9 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BARRA DA ESTIVA",
   "BARRA DALCANTAR",
   "BARRA DE GUABIR",
-  "BARRA DE SANTA ",
+  "BARRA DE SANTA",
   "BARRA DE SANTAN",
-  "BARRA DE SANTO ",
+  "BARRA DE SANTO",
   "BARRA DE SAO FR",
   "BARRA DE SAO MI",
   "BARRA DO BUGRES",
@@ -33991,7 +33991,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BELAGUA",
   "BELEM",
   "BELEM DE MARIA",
-  "BELEM DO BREJO ",
+  "BELEM DO BREJO",
   "BELEM DO PIAUI",
   "BELEM DO SAO FR",
   "BELFORD ROXO",
@@ -34042,7 +34042,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BOA HORA",
   "BOA NOVA",
   "BOA VENTURA",
-  "BOA VENTURA DE ",
+  "BOA VENTURA DE",
   "BOA VIAGEM",
   "BOA VISTA",
   "BOA VISTA DA AP",
@@ -34095,8 +34095,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BOM RETIRO",
   "BOM RETIRO DO S",
   "BOM SUCESSO",
-  "BOM SUCESSO DE ",
-  "BOM SUCESSO DO ",
+  "BOM SUCESSO DE",
+  "BOM SUCESSO DO",
   "BOMBINHAS",
   "BONFIM",
   "BONFIM DO PIAUI",
@@ -34136,8 +34136,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BRAS PIRES",
   "BRASIL NOVO",
   "BRASILANDIA",
-  "BRASILANDIA DE ",
-  "BRASILANDIA DO ",
+  "BRASILANDIA DE",
+  "BRASILANDIA DO",
   "BRASILEIA",
   "BRASILEIRA",
   "BRASILIA",
@@ -34153,7 +34153,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "BREJINHO DE NAZ",
   "BREJO",
   "BREJO ALEGRE",
-  "BREJO DA MADRE ",
+  "BREJO DA MADRE",
   "BREJO DE AREIA",
   "BREJO DO CRUZ",
   "BREJO DO PIAUI",
@@ -34264,7 +34264,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CAIBI",
   "CAICARA",
   "CAICARA DO NORT",
-  "CAICARA DO RIO ",
+  "CAICARA DO RIO",
   "CAICO",
   "CAIEIRAS",
   "CAIRU",
@@ -34311,7 +34311,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CAMBUQUIRA",
   "CAMETA",
   "CAMOCIM",
-  "CAMOCIM DE SAO ",
+  "CAMOCIM DE SAO",
   "CAMPANARIO",
   "CAMPANHA",
   "CAMPESTRE",
@@ -34323,7 +34323,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CAMPINA DO MONT",
   "CAMPINA DO SIMA",
   "CAMPINA GRANDE",
-  "CAMPINA GRANDE ",
   "CAMPINA VERDE",
   "CAMPINACU",
   "CAMPINAPOLIS",
@@ -34348,8 +34347,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CAMPO GRANDE",
   "CAMPO GRANDE DO",
   "CAMPO LARGO",
-  "CAMPO LARGO DO ",
-  "CAMPO LIMPO DE ",
+  "CAMPO LARGO DO",
+  "CAMPO LIMPO DE",
   "CAMPO LIMPO PAU",
   "CAMPO MAGRO",
   "CAMPO MAIOR",
@@ -34403,7 +34402,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CANHOBA",
   "CANHOTINHO",
   "CANINDE",
-  "CANINDE DE SAO ",
+  "CANINDE DE SAO",
   "CANITAR",
   "CANOAS",
   "CANOINHAS",
@@ -34426,7 +34425,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CAPELA",
   "CAPELA DE SANTA",
   "CAPELA DO ALTO",
-  "CAPELA DO ALTO ",
   "CAPELA NOVA",
   "CAPELINHA",
   "CAPETINGA",
@@ -34506,7 +34504,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CARNAUBA DOS DA",
   "CARNAUBAIS",
   "CARNAUBAL",
-  "CARNAUBEIRA DA ",
+  "CARNAUBEIRA DA",
   "CARNEIRINHO",
   "CARNEIROS",
   "CAROEBE",
@@ -34548,7 +34546,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CATANDUVAS",
   "CATARINA",
   "CATAS ALTAS",
-  "CATAS ALTAS DA ",
+  "CATAS ALTAS DA",
   "CATENDE",
   "CATIGUA",
   "CATINGUEIRA",
@@ -34582,7 +34580,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CENTRAL DO MARA",
   "CENTRALINA",
   "CENTRO DO GUILH",
-  "CENTRO NOVO DO ",
+  "CENTRO NOVO DO",
   "CEREJEIRAS",
   "CERES",
   "CERQUEIRA CESAR",
@@ -34765,9 +34763,9 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CORONEL PILAR",
   "CORONEL SAPUCAI",
   "CORONEL VIVIDA",
-  "CORONEL XAVIER ",
+  "CORONEL XAVIER",
   "CORREGO DANTA",
-  "CORREGO DO BOM ",
+  "CORREGO DO BOM",
   "CORREGO DO OURO",
   "CORREGO FUNDO",
   "CORREGO NOVO",
@@ -34866,7 +34864,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "CURRAIS NOVOS",
   "CURRAL DE CIMA",
   "CURRAL DE DENTR",
-  "CURRAL NOVO DO ",
+  "CURRAL NOVO DO",
   "CURRAL VELHO",
   "CURRALINHO",
   "CURRALINHOS",
@@ -34925,8 +34923,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "DIVINOLANDIA",
   "DIVINOLANDIA DE",
   "DIVINOPOLIS",
-  "DIVINOPOLIS DE ",
-  "DIVINOPOLIS DO ",
+  "DIVINOPOLIS DE",
+  "DIVINOPOLIS DO",
   "DIVISA ALEGRE",
   "DIVISA NOVA",
   "DIVISOPOLIS",
@@ -34934,7 +34932,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "DOIS CORREGOS",
   "DOIS IRMAOS",
   "DOIS IRMAOS DAS",
-  "DOIS IRMAOS DO ",
+  "DOIS IRMAOS DO",
   "DOIS LAJEADOS",
   "DOIS RIACHOS",
   "DOIS VIZINHOS",
@@ -35049,7 +35047,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "ESPIGAO DOESTE",
   "ESPINOSA",
   "ESPIRITO SANTO",
-  "ESPIRITO SANTO ",
   "ESPLANADA",
   "ESPUMOSO",
   "ESTACAO",
@@ -35160,7 +35157,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "FORMOSA",
   "FORMOSA DA SERR",
   "FORMOSA DO OEST",
-  "FORMOSA DO RIO ",
+  "FORMOSA DO RIO",
   "FORMOSA DO SUL",
   "FORMOSO",
   "FORMOSO DO ARAG",
@@ -35278,7 +35275,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "GOVERNADOR ARCH",
   "GOVERNADOR CELS",
   "GOVERNADOR DIXS",
-  "GOVERNADOR EDIS",
   "GOVERNADOR EUGE",
   "GOVERNADOR JORG",
   "GOVERNADOR LIND",
@@ -35659,7 +35655,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "ITAMBACURI",
   "ITAMBARACA",
   "ITAMBE",
-  "ITAMBE DO MATO ",
+  "ITAMBE DO MATO",
   "ITAMOGI",
   "ITAMONTE",
   "ITANAGRA",
@@ -35678,7 +35674,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "ITAPE",
   "ITAPEBI",
   "ITAPECERICA",
-  "ITAPECERICA DA ",
+  "ITAPECERICA DA",
   "ITAPECURU MIRIM",
   "ITAPEJARA DOEST",
   "ITAPEMA",
@@ -35918,7 +35914,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "JOSE BONIFACIO",
   "JOSE DA PENHA",
   "JOSE DE FREITAS",
-  "JOSE GONCALVES ",
+  "JOSE GONCALVES",
   "JOSE RAYDAN",
   "JOSELANDIA",
   "JOSENOPOLIS",
@@ -35993,7 +35989,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "LAGOA DE PEDRAS",
   "LAGOA DE SAO FR",
   "LAGOA DE VELHOS",
-  "LAGOA DO BARRO ",
+  "LAGOA DO BARRO",
   "LAGOA DO CARRO",
   "LAGOA DO MATO",
   "LAGOA DO OURO",
@@ -36002,7 +35998,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "LAGOA DO TOCANT",
   "LAGOA DOS GATOS",
   "LAGOA DOS PATOS",
-  "LAGOA DOS TRES ",
+  "LAGOA DOS TRES",
   "LAGOA DOURADA",
   "LAGOA FORMOSA",
   "LAGOA GRANDE",
@@ -36043,7 +36039,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "LARANJAL DO JAR",
   "LARANJAL PAULIS",
   "LARANJEIRAS",
-  "LARANJEIRAS DO ",
+  "LARANJEIRAS DO",
   "LASSANCE",
   "LASTRO",
   "LAURENTINO",
@@ -36324,10 +36320,10 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "MAUA DA SERRA",
   "MAUES",
   "MAURILANDIA",
-  "MAURILANDIA DO ",
+  "MAURILANDIA DO",
   "MAURITI",
   "MAXARANGUAPE",
-  "MAXIMILIANO DE ",
+  "MAXIMILIANO DE",
   "MAZAGAO",
   "MEDEIROS",
   "MEDEIROS NETO",
@@ -36442,8 +36438,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "MONTE MOR",
   "MONTE NEGRO",
   "MONTE SANTO",
-  "MONTE SANTO DE ",
-  "MONTE SANTO DO ",
+  "MONTE SANTO DE",
+  "MONTE SANTO DO",
   "MONTE SIAO",
   "MONTEIRO",
   "MONTEIRO LOBATO",
@@ -36456,7 +36452,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "MONTIVIDIU",
   "MONTIVIDIU DO N",
   "MORADA NOVA",
-  "MORADA NOVA DE ",
+  "MORADA NOVA DE",
   "MORAUJO",
   "MOREILANDIA",
   "MOREIRA SALES",
@@ -36467,7 +36463,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "MORRINHOS",
   "MORRINHOS DO SU",
   "MORRO AGUDO",
-  "MORRO AGUDO DE ",
+  "MORRO AGUDO DE",
   "MORRO CABECA NO",
   "MORRO DA FUMACA",
   "MORRO DA GARCA",
@@ -36586,7 +36582,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "NOVA ERA",
   "NOVA ERECHIM",
   "NOVA ESPERANCA",
-  "NOVA ESPERANCA ",
   "NOVA EUROPA",
   "NOVA FATIMA",
   "NOVA FLORESTA",
@@ -36598,7 +36593,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "NOVA HARTZ",
   "NOVA IBIA",
   "NOVA IGUACU",
-  "NOVA IGUACU DE ",
+  "NOVA IGUACU DE",
   "NOVA INDEPENDEN",
   "NOVA IORQUE",
   "NOVA IPIXUNA",
@@ -36619,7 +36614,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "NOVA ODESSA",
   "NOVA OLIMPIA",
   "NOVA OLINDA",
-  "NOVA OLINDA DO ",
+  "NOVA OLINDA DO",
   "NOVA PADUA",
   "NOVA PALMA",
   "NOVA PALMEIRA",
@@ -36662,7 +36657,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "NOVO GAMA",
   "NOVO HAMBURGO",
   "NOVO HORIZONTE",
-  "NOVO HORIZONTE ",
   "NOVO ITACOLOMI",
   "NOVO JARDIM",
   "NOVO LINO",
@@ -36690,7 +36684,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "OLARIA",
   "OLEO",
   "OLHO DAGUA",
-  "OLHO DAGUA DAS ",
+  "OLHO DAGUA DAS",
   "OLHO DAGUA DO B",
   "OLHO DAGUA DO C",
   "OLHO DAGUA DO P",
@@ -36699,7 +36693,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "OLIMPIA",
   "OLIMPIO NORONHA",
   "OLINDA",
-  "OLINDA NOVA DO ",
+  "OLINDA NOVA DO",
   "OLINDINA",
   "OLIVEDOS",
   "OLIVEIRA",
@@ -37013,7 +37007,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "PIEDADE",
   "PIEDADE DE CARA",
   "PIEDADE DE PONT",
-  "PIEDADE DO RIO ",
+  "PIEDADE DO RIO",
   "PIEDADE DOS GER",
   "PIEN",
   "PILAO ARCADO",
@@ -37025,7 +37019,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "PIMENTA",
   "PIMENTA BUENO",
   "PIMENTEIRAS",
-  "PIMENTEIRAS DO ",
+  "PIMENTEIRAS DO",
   "PINDAI",
   "PINDAMONHANGABA",
   "PINDAREMIRIM",
@@ -37044,7 +37038,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "PINHALZINHO",
   "PINHAO",
   "PINHEIRAL",
-  "PINHEIRINHO DO ",
+  "PINHEIRINHO DO",
   "PINHEIRO",
   "PINHEIRO MACHAD",
   "PINHEIRO PRETO",
@@ -37389,6 +37383,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "RIBEIRAO PRETO",
   "RIBEIRAO VERMEL",
   "RIBEIRAOZINHO",
+  "RIBEIRAOZINHO D",
   "RIBEIRO GONCALV",
   "RIBEIROPOLIS",
   "RIFAINA",
@@ -37515,7 +37510,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SALETE",
   "SALGADINHO",
   "SALGADO",
-  "SALGADO DE SAO ",
+  "SALGADO DE SAO",
   "SALGADO FILHO",
   "SALGUEIRO",
   "SALINAS",
@@ -37556,7 +37551,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA CARMEM",
   "SANTA CECILIA",
   "SANTA CECILIA D",
-  "SANTA CLARA DO ",
+  "SANTA CLARA DO",
   "SANTA CLARA DOE",
   "SANTA CRUZ",
   "SANTA CRUZ CABR",
@@ -37564,7 +37559,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA CRUZ DA C",
   "SANTA CRUZ DA E",
   "SANTA CRUZ DA V",
-  "SANTA CRUZ DAS ",
+  "SANTA CRUZ DAS",
   "SANTA CRUZ DE G",
   "SANTA CRUZ DE M",
   "SANTA CRUZ DE S",
@@ -37575,8 +37570,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA CRUZ DO R",
   "SANTA CRUZ DO S",
   "SANTA CRUZ DO X",
-  "SANTA CRUZ DOS ",
-  "SANTA EFIGENIA ",
+  "SANTA CRUZ DOS",
+  "SANTA EFIGENIA",
   "SANTA ERNESTINA",
   "SANTA FE",
   "SANTA FE DE GOI",
@@ -37584,7 +37579,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA FE DO ARA",
   "SANTA FE DO SUL",
   "SANTA FILOMENA",
-  "SANTA FILOMENA ",
   "SANTA GERTRUDES",
   "SANTA HELENA",
   "SANTA HELENA DE",
@@ -37597,20 +37591,19 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA LUCIA",
   "SANTA LUZ",
   "SANTA LUZIA",
-  "SANTA LUZIA DO ",
+  "SANTA LUZIA DO",
   "SANTA LUZIA DOE",
   "SANTA MARGARIDA",
   "SANTA MARIA",
-  "SANTA MARIA DA ",
+  "SANTA MARIA DA",
   "SANTA MARIA DAS",
-  "SANTA MARIA DE ",
-  "SANTA MARIA DO ",
+  "SANTA MARIA DE",
+  "SANTA MARIA DO",
   "SANTA MARIA MAD",
   "SANTA MARIANA",
   "SANTA MERCEDES",
   "SANTA MONICA",
   "SANTA QUITERIA",
-  "SANTA QUITERIA ",
   "SANTA RITA",
   "SANTA RITA DE C",
   "SANTA RITA DE I",
@@ -37642,7 +37635,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTA VITORIA D",
   "SANTALUZ",
   "SANTANA",
-  "SANTANA DA BOA ",
+  "SANTANA DA BOA",
   "SANTANA DA PONT",
   "SANTANA DA VARG",
   "SANTANA DE CATA",
@@ -37665,7 +37658,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTANA DO PARA",
   "SANTANA DO PIAU",
   "SANTANA DO RIAC",
-  "SANTANA DO SAO ",
+  "SANTANA DO SAO",
   "SANTANA DO SERI",
   "SANTANA DOS GAR",
   "SANTANA DOS MON",
@@ -37676,9 +37669,9 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTIAGO DO SUL",
   "SANTO AFONSO",
   "SANTO AMARO",
-  "SANTO AMARO DA ",
+  "SANTO AMARO DA",
   "SANTO AMARO DAS",
-  "SANTO AMARO DO ",
+  "SANTO AMARO DO",
   "SANTO ANASTACIO",
   "SANTO ANDRE",
   "SANTO ANGELO",
@@ -37688,7 +37681,6 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SANTO CRISTO",
   "SANTO ESTEVAO",
   "SANTO EXPEDITO",
-  "SANTO EXPEDITO ",
   "SANTO HIPOLITO",
   "SANTO INACIO",
   "SANTO INACIO DO",
@@ -37714,8 +37706,8 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO BRAS",
   "SAO BRAS DO SUA",
   "SAO BRAZ DO PIA",
-  "SAO CAETANO DE ",
-  "SAO CAETANO DO ",
+  "SAO CAETANO DE",
+  "SAO CAETANO DO",
   "SAO CAITANO",
   "SAO CARLOS",
   "SAO CARLOS DO I",
@@ -37740,13 +37732,13 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO FRANCISCO",
   "SAO FRANCISCO D",
   "SAO GABRIEL",
-  "SAO GABRIEL DA ",
-  "SAO GABRIEL DO ",
+  "SAO GABRIEL DA",
+  "SAO GABRIEL DO",
   "SAO GERALDO",
-  "SAO GERALDO DA ",
-  "SAO GERALDO DO ",
+  "SAO GERALDO DA",
+  "SAO GERALDO DO",
   "SAO GONCALO",
-  "SAO GONCALO DO ",
+  "SAO GONCALO DO",
   "SAO GONCALO DOS",
   "SAO GOTARDO",
   "SAO JERONIMO",
@@ -37797,9 +37789,9 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO JOAO EVANGE",
   "SAO JOAO NEPOMU",
   "SAO JOAQUIM",
-  "SAO JOAQUIM DA ",
-  "SAO JOAQUIM DE ",
-  "SAO JOAQUIM DO ",
+  "SAO JOAQUIM DA",
+  "SAO JOAQUIM DE",
+  "SAO JOAQUIM DO",
   "SAO JORGE",
   "SAO JORGE DO IV",
   "SAO JORGE DO PA",
@@ -37888,7 +37880,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO MIGUEL",
   "SAO MIGUEL ARCA",
   "SAO MIGUEL DA B",
-  "SAO MIGUEL DAS ",
+  "SAO MIGUEL DAS",
   "SAO MIGUEL DE T",
   "SAO MIGUEL DO A",
   "SAO MIGUEL DO F",
@@ -37897,7 +37889,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO MIGUEL DO O",
   "SAO MIGUEL DO P",
   "SAO MIGUEL DO T",
-  "SAO MIGUEL DOS ",
+  "SAO MIGUEL DOS",
   "SAO NICOLAU",
   "SAO PATRICIO",
   "SAO PAULO",
@@ -37942,11 +37934,11 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SAO VALENTIM",
   "SAO VALENTIM DO",
   "SAO VALERIO",
-  "SAO VALERIO DO ",
+  "SAO VALERIO DO",
   "SAO VENDELINO",
   "SAO VICENTE",
-  "SAO VICENTE DE ",
-  "SAO VICENTE DO ",
+  "SAO VICENTE DE",
+  "SAO VICENTE DO",
   "SAO VICENTE FER",
   "SAPE",
   "SAPEACU",
@@ -38029,7 +38021,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "SERRA DOURADA",
   "SERRA GRANDE",
   "SERRA NEGRA",
-  "SERRA NEGRA DO ",
+  "SERRA NEGRA DO",
   "SERRA NOVA DOUR",
   "SERRA PRETA",
   "SERRA REDONDA",
@@ -38221,7 +38213,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "TERESINA DE GOI",
   "TERESOPOLIS",
   "TEREZINHA",
-  "TEREZOPOLIS DE ",
+  "TEREZOPOLIS DE",
   "TERRA ALTA",
   "TERRA BOA",
   "TERRA DE AREIA",
@@ -38285,7 +38277,7 @@ export const BRAZILIAN_RECEIVER_CITIES: readonly string[] = [
   "TREMEMBE",
   "TRES ARROIOS",
   "TRES BARRAS",
-  "TRES BARRAS DO ",
+  "TRES BARRAS DO",
   "TRES CACHOEIRAS",
   "TRES CORACOES",
   "TRES COROAS",

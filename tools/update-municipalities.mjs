@@ -73,6 +73,7 @@ function projectCity(city) {
     .replace(/[^A-Za-z0-9 ]/g, '')
     .trim()
     .substring(0, 15)
+    .trimEnd()
     .toUpperCase();
 }
 
