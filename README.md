@@ -36,6 +36,11 @@ const payload = generateStaticBrCode({
 // → '000201...<EMV payload>...6304XXXX'
 ```
 
+`generateStaticBrCode` applies the Pix/BR Code projections before encoding: it trims strings, projects
+`receiverName`, `receiverCity`, `referenceLabel` and `description`, truncates fields with BACEN limits,
+and rejects values that cannot be safely fixed, such as an empty/overlong Pix key or invalid amount.
+`receiverCity` must match a Brazilian municipality from the bundled IBGE list after projection.
+
 ### Parse
 
 ```ts
@@ -71,14 +76,29 @@ Generates a static Pix BR Code EMV payload with CRC-16/CCITT checksum.
 
 ```ts
 interface BrCodeParams {
-  pixKey: string;         // CPF, CNPJ, email, phone or EVP
-  receiverName: string;   // already projected (no accents, uppercase, max 25)
-  receiverCity: string;   // already projected (no accents, uppercase, max 15)
-  referenceLabel: string; // max 25 alphanumeric chars
-  amount?: number;        // omit for open-value charges
-  description?: string;
+  pixKey: string;         // trimmed, CPF/CNPJ masks removed, 1..77 chars
+  receiverName: string;   // projected to no accents, uppercase, max 25
+  receiverCity: string;   // projected to max 15 and validated against Brazilian municipalities
+  referenceLabel: string; // alphanumeric txid, max 25; empty projection becomes ***
+  amount?: number;        // finite non-negative BRL, formatted with 2 decimals, max 13 chars
+  description?: string;   // trimmed, max 72, and shortened further if the Pix key needs room
 }
 ```
+
+Throws `Error` if a required field is empty after normalization, if `receiverCity` does not project to a
+Brazilian municipality accepted by Pix field `60`, if `pixKey` is outside `1..77`, or if `amount` cannot
+fit BR Code field `54`.
+
+### BACEN field limits applied
+
+| Field | Limit | Behavior |
+|-------|-------|----------|
+| `26/01` Pix key | `1..77` | trimmed, CPF/CNPJ masks removed, validated and never truncated |
+| `26/02` infoAdicional | `1..72` | trimmed and truncated; may be shortened further so field `26` stays <= `99` |
+| `54` Transaction Amount | `1..13` | formatted as decimal BRL and validated |
+| `59` Merchant Name | `1..25` | projected with `projectReceiverName` |
+| `60` Merchant City | `1..15` | projected with `projectCity` and checked against municipalities |
+| `62/05` Reference Label / txid | `1..25` | projected to ASCII alphanumeric; empty becomes `***` |
 
 ### `parseStaticBrCode(payload: string): ParsedBrCode`
 
@@ -106,14 +126,47 @@ Full validation (CRC + required fields). Never throws.
 ### Projections
 
 ```ts
+normalizePixKey(pixKey: string): string
+// Trim, remove CPF/CNPJ masks, normalize +55 phone masks and enforce length 1..77.
+
 projectReceiverName(name: string): string
 // Remove accents, strip non-alphanumeric, uppercase, truncate to 25 chars
 
 projectCity(city: string): string
 // Remove accents, strip non-alphanumeric, uppercase, truncate to 15 chars
 
+projectDescription(description: string): string
+// Trim and truncate the optional Pix infoAdicional to 72 chars
+
+projectReferenceLabel(referenceLabel: string): string
+// Remove accents, keep only letters/digits, truncate to 25 chars, fallback to ***
+
+isValidReceiverCity(city: string): boolean
+// True when projectCity(city) is in the bundled Brazilian municipality list
+
+assertValidReceiverCity(city: string): void
+// Throws when projectCity(city) is not a valid Brazilian municipality
+
 buildBrCodeRef(id: string): string
 // Strip hyphens from UUID, uppercase, truncate to 25 chars
+```
+
+### Brazilian municipalities
+
+The package bundles the official municipality list from the IBGE Localidades API and exports:
+
+```ts
+BRAZILIAN_MUNICIPALITIES
+// [{ code: '3550308', uf: 'SP', name: 'São Paulo', receiverCity: 'SAO PAULO' }, ...]
+
+BRAZILIAN_RECEIVER_CITIES
+// Unique projected values accepted for Pix receiverCity / EMV field 60
+```
+
+Refresh the generated list with:
+
+```bash
+npm run update:municipalities
 ```
 
 ## EMV field map
@@ -141,11 +194,13 @@ Generating a valid Pix static BR Code requires correct EMV TLV encoding, specifi
 - Parses static BR Code payloads back to structured objects
 - Validates CRC-16/CCITT checksums
 - Normalizes receiver name, city, and reference label per spec
+- Validates receiver city against Brazilian municipalities from IBGE
+- Applies Pix/BR Code field limits during generation
 
 ## Out of scope
 
 - Does **not** generate QR Code images (use a QR library on top)
-- Does **not** validate Pix key format semantically (CPF checksum, email format, etc.)
+- Does **not** validate Pix key format semantically (CPF checksum, email format, etc.), beyond BR Code length/mask normalization
 - Does **not** handle dynamic BR Code / Pix cobrança com vencimento
 - Does **not** make any network requests
 
@@ -153,6 +208,7 @@ Generating a valid Pix static BR Code requires correct EMV TLV encoding, specifi
 
 - [Manual do BR Code (BACEN)](https://www.bcb.gov.br/content/estabilidadefinanceira/ativosdosite/Manual%20do%20BR%20Code.pdf)
 - [Manual de Padrões para Iniciação do Pix (BACEN)](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf)
+- [API de Localidades do IBGE](https://servicodados.ibge.gov.br/api/docs/localidades)
 - [CRC-16 validation discussion — bacen/pix-api #189](https://github.com/bacen/pix-api/issues/189)
 
 ## License

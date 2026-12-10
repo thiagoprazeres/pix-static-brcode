@@ -1,8 +1,17 @@
 {
   "name": "@thiagoprazeres/pix-static-brcode",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Generate, parse and validate Brazilian Pix static BR Code (EMV QRCPS-MPM) — zero runtime dependencies",
-  "keywords": ["pix", "brcode", "qrcode", "emv", "bacen", "brazil", "fintech", "crc16"],
+  "keywords": [
+    "pix",
+    "brcode",
+    "qrcode",
+    "emv",
+    "bacen",
+    "brazil",
+    "fintech",
+    "crc16"
+  ],
   "author": "Thiago Prazeres <thiago@cafeina.dev>",
   "license": "Apache-2.0",
   "repository": {
@@ -10,7 +19,9 @@
     "url": "git+https://github.com/thiagoprazeres/pix-static-brcode.git"
   },
   "homepage": "https://github.com/thiagoprazeres/pix-static-brcode#readme",
-  "bugs": { "url": "https://github.com/thiagoprazeres/pix-static-brcode/issues" },
+  "bugs": {
+    "url": "https://github.com/thiagoprazeres/pix-static-brcode/issues"
+  },
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -21,11 +32,15 @@
       "require": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build": "tsup",
+    "build": "tsup && tsc --project tsconfig.build.json",
     "test": "vitest run",
-    "prepublishOnly": "npm run build"
+    "update:municipalities": "node tools/update-municipalities.mjs",
+    "prepublishOnly": "npm run build",
+    "typecheck": "tsc --noEmit"
   },
   "publishConfig": {
     "access": "public"
@@ -34,8 +49,8 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "tsup": "^8.5.1",
-    "typescript": "^6.0.3",
-    "vitest": "^4.1.8"
+    "tsup": "9.0.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
   }
 }

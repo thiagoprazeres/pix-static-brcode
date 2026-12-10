@@ -1,8 +1,46 @@
 import { crc16 } from './crc16.js';
+import { BRAZILIAN_RECEIVER_CITIES } from './municipalities.js';
+
+export {
+  BRAZILIAN_MUNICIPALITIES,
+  BRAZILIAN_RECEIVER_CITIES,
+  IBGE_MUNICIPALITIES_ENDPOINT,
+  type BrazilianMunicipality,
+} from './municipalities.js';
+
+export const BR_CODE_LIMITS = {
+  tlvValue: 99,
+  pixKey: 77,
+  receiverName: 25,
+  receiverCity: 15,
+  referenceLabel: 25,
+  description: 72,
+  amount: 13,
+} as const;
+
+const PIX_GUI = 'br.gov.bcb.pix';
+const ALPHANUMERIC_SPACE = /[^A-Za-z0-9 ]/g;
+const ALPHANUMERIC = /[^A-Za-z0-9]/g;
+const MASKED_DOCUMENT_KEY = /^[\d\s./-]+$/;
+const MASKED_INTERNATIONAL_PHONE_KEY = /^\+[\d\s().-]+$/;
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
 function field(id: string, value: string): string {
+  if (!/^\d{2}$/.test(id)) {
+    throw new Error(`Invalid BR Code field id: "${id}". Field ids must have 2 digits.`);
+  }
+
+  if (value.length === 0) {
+    throw new Error(`Invalid BR Code field ${id}: value must not be empty.`);
+  }
+
+  if (value.length > BR_CODE_LIMITS.tlvValue) {
+    throw new Error(
+      `Invalid BR Code field ${id}: value has ${value.length} characters, maximum is ${BR_CODE_LIMITS.tlvValue}.`,
+    );
+  }
+
   const length = value.length.toString().padStart(2, '0');
   return `${id}${length}${value}`;
 }
@@ -15,10 +53,38 @@ function parseField(payload: string, pos: number): { id: string; value: string; 
   return { id, value: payload.slice(pos + 4, pos + 4 + len), next: pos + 4 + len };
 }
 
+function assertLength(fieldName: string, value: string, min: number, max: number): void {
+  if (value.length < min || value.length > max) {
+    throw new Error(
+      `Invalid ${fieldName}: value has ${value.length} characters, expected ${min}..${max}.`,
+    );
+  }
+}
+
+function assertNotEmptyAfterProjection(fieldName: string, value: string): void {
+  if (value.length === 0) {
+    throw new Error(`Invalid ${fieldName}: empty after normalization.`);
+  }
+}
+
 // ─── Projections ─────────────────────────────────────────────────────────────
 
 export function removeAccents(str: string): string {
   return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+export function normalizePixKey(pixKey: string): string {
+  const trimmed = pixKey.trim();
+  const digits = trimmed.replace(/\D/g, '');
+  const normalized =
+    MASKED_DOCUMENT_KEY.test(trimmed) && (digits.length === 11 || digits.length === 14)
+      ? digits
+      : MASKED_INTERNATIONAL_PHONE_KEY.test(trimmed)
+        ? `+${digits}`
+        : trimmed;
+
+  assertLength('Pix key', normalized, 1, BR_CODE_LIMITS.pixKey);
+  return normalized;
 }
 
 /**
@@ -27,9 +93,9 @@ export function removeAccents(str: string): string {
  */
 export function projectReceiverName(name: string): string {
   return removeAccents(name)
-    .replace(/[^A-Za-z0-9 ]/g, '')
+    .replace(ALPHANUMERIC_SPACE, '')
     .trim()
-    .substring(0, 25)
+    .substring(0, BR_CODE_LIMITS.receiverName)
     .toUpperCase();
 }
 
@@ -39,10 +105,56 @@ export function projectReceiverName(name: string): string {
  */
 export function projectCity(city: string): string {
   return removeAccents(city)
-    .replace(/[^A-Za-z0-9 ]/g, '')
+    .replace(ALPHANUMERIC_SPACE, '')
     .trim()
-    .substring(0, 15)
+    .substring(0, BR_CODE_LIMITS.receiverCity)
     .toUpperCase();
+}
+
+/**
+ * Normalizes the static QR Code additional information field (26/02).
+ *
+ * The field accepts free text but is limited to 72 characters by Pix. During
+ * generation it can be shortened further to keep Merchant Account Info <= 99.
+ */
+export function projectDescription(description: string): string {
+  return description.trim().substring(0, BR_CODE_LIMITS.description);
+}
+
+/**
+ * Normalizes the static QR Code transaction identifier (62/05).
+ *
+ * Pix allows only letters and decimal digits for txid. Empty values are encoded
+ * as "***", the EMV placeholder for "no merchant-defined reference".
+ */
+export function projectReferenceLabel(referenceLabel: string): string {
+  return (
+    removeAccents(referenceLabel).trim().replace(ALPHANUMERIC, '').substring(0, BR_CODE_LIMITS.referenceLabel) || '***'
+  );
+}
+
+const VALID_RECEIVER_CITIES = new Set<string>(BRAZILIAN_RECEIVER_CITIES);
+
+/**
+ * Returns `true` when the value projects to a Brazilian municipality accepted by Pix field 60.
+ *
+ * The comparison uses `projectCity`, because BR Code stores merchant city without accents,
+ * in uppercase and truncated to 15 characters.
+ */
+export function isValidReceiverCity(city: string): boolean {
+  const projected = projectCity(city);
+  return projected.length > 0 && VALID_RECEIVER_CITIES.has(projected);
+}
+
+/**
+ * Throws when the value is not a Brazilian municipality after BR Code projection.
+ */
+export function assertValidReceiverCity(city: string): void {
+  if (!isValidReceiverCity(city)) {
+    throw new Error(
+      `Invalid receiver city: "${city}". Use a Brazilian municipality projected with projectCity(...).`,
+    );
+  }
 }
 
 /**
@@ -50,23 +162,65 @@ export function projectCity(city: string): string {
  * Strips hyphens and truncates to 25 alphanumeric chars, uppercased.
  */
 export function buildBrCodeRef(id: string): string {
-  return id.replace(/-/g, '').substring(0, 25).toUpperCase();
+  return removeAccents(id)
+    .replace(/-/g, '')
+    .replace(ALPHANUMERIC, '')
+    .substring(0, BR_CODE_LIMITS.referenceLabel)
+    .toUpperCase();
+}
+
+function fitDescriptionToMerchantAccountInfo(baseMerchantAccountInfo: string, description: string): string | undefined {
+  const projected = projectDescription(description);
+  if (!projected) return undefined;
+
+  const available = BR_CODE_LIMITS.tlvValue - baseMerchantAccountInfo.length - 4;
+  if (available <= 0) return undefined;
+
+  return projected.substring(0, Math.min(projected.length, available));
+}
+
+function formatAmount(amount: number): string {
+  if (!Number.isFinite(amount) || amount < 0) {
+    throw new Error('Invalid amount: expected a finite non-negative number.');
+  }
+
+  const formatted = amount.toFixed(2);
+  assertLength('amount', formatted, 1, BR_CODE_LIMITS.amount);
+  return formatted;
+}
+
+function parseAmountValue(value: string): number {
+  assertLength('amount', value, 1, BR_CODE_LIMITS.amount);
+  if (!/^\d+(?:\.\d{1,2})?$/.test(value)) {
+    throw new Error('Invalid amount: expected digits with optional dot decimal separator.');
+  }
+
+  return Number(value);
+}
+
+function assertParsedReferenceLabel(referenceLabel: string): void {
+  if (referenceLabel === '***') return;
+
+  assertLength('reference label', referenceLabel, 1, BR_CODE_LIMITS.referenceLabel);
+  if (/[^A-Za-z0-9]/.test(referenceLabel)) {
+    throw new Error('Invalid reference label: Pix txid allows only letters and decimal digits.');
+  }
 }
 
 // ─── Generation ──────────────────────────────────────────────────────────────
 
 export interface BrCodeParams {
-  /** Pix key (CPF, CNPJ, email, phone or EVP) */
+  /** Pix key (CPF, CNPJ, email, phone or EVP). Trimmed and limited to 77 chars. */
   pixKey: string;
-  /** Receiver name — already projected (no accents, uppercase, max 25 chars) */
+  /** Receiver name. Projected to no accents, uppercase, alphanumeric/spaces, max 25 chars. */
   receiverName: string;
-  /** Receiver city — already projected (no accents, uppercase, max 15 chars) */
+  /** Receiver city — Brazilian municipality; projected and validated before BR Code generation. */
   receiverCity: string;
-  /** Reference label (field 62, sub-field 05). Max 25 alphanumeric chars. */
+  /** Reference label (field 62, sub-field 05). Trimmed, alphanumeric, max 25 chars. */
   referenceLabel: string;
-  /** Amount in BRL. Will be formatted to 2 decimal places. Omit for open-value. */
+  /** Amount in BRL. Formatted to 2 decimal places, max 13 chars. Omit for open-value. */
   amount?: number | undefined;
-  /** Optional message. Max 72 chars. */
+  /** Optional message. Trimmed and truncated to Pix/BR Code limits. */
   description?: string | undefined;
 }
 
@@ -77,18 +231,30 @@ export interface BrCodeParams {
  */
 export function generateStaticBrCode(params: BrCodeParams): string {
   const { pixKey, receiverName, receiverCity, referenceLabel, amount, description } = params;
+  const normalizedPixKey = normalizePixKey(pixKey);
+  const projectedReceiverName = projectReceiverName(receiverName);
+  const projectedReceiverCity = projectCity(receiverCity);
+  const label = projectReferenceLabel(referenceLabel);
+  const formattedAmount = amount !== undefined ? formatAmount(amount) : undefined;
+
+  assertNotEmptyAfterProjection('receiver name', projectedReceiverName);
+  assertValidReceiverCity(projectedReceiverCity);
 
   const merchantAccountInfoFields = [
-    field('00', 'br.gov.bcb.pix'),
-    field('01', pixKey),
-    ...(description ? [field('02', description.substring(0, 72))] : []),
+    field('00', PIX_GUI),
+    field('01', normalizedPixKey),
   ];
+
+  const fittedDescription =
+    description !== undefined ? fitDescriptionToMerchantAccountInfo(merchantAccountInfoFields.join(''), description) : undefined;
+
+  if (fittedDescription) {
+    merchantAccountInfoFields.push(field('02', fittedDescription));
+  }
+
   const merchantAccountInfo = field('26', merchantAccountInfoFields.join(''));
 
-  const label = referenceLabel.replace(/[^A-Za-z0-9]/g, '').substring(0, 25) || '***';
   const additionalDataField = field('62', field('05', label));
-
-  const formattedAmount = amount !== undefined ? amount.toFixed(2) : undefined;
 
   const parts = [
     field('00', '01'),
@@ -97,8 +263,8 @@ export function generateStaticBrCode(params: BrCodeParams): string {
     field('53', '986'),
     ...(formattedAmount ? [field('54', formattedAmount)] : []),
     field('58', 'BR'),
-    field('59', receiverName),
-    field('60', receiverCity),
+    field('59', projectedReceiverName),
+    field('60', projectedReceiverCity),
     additionalDataField,
     '6304',
   ];
@@ -159,7 +325,7 @@ export function parseStaticBrCode(payload: string): ParsedBrCode {
         if (sub.id === '02') description = sub.value;
       }
     } else if (f.id === '54') {
-      amount = parseFloat(f.value);
+      amount = parseAmountValue(f.value);
     } else if (f.id === '59') {
       receiverName = f.value;
     } else if (f.id === '60') {
@@ -179,6 +345,19 @@ export function parseStaticBrCode(payload: string): ParsedBrCode {
   if (!pixKey) throw new Error('Invalid BR Code: missing Pix key (field 26/01)');
   if (!receiverName) throw new Error('Invalid BR Code: missing receiver name (field 59)');
   if (!receiverCity) throw new Error('Invalid BR Code: missing receiver city (field 60)');
+
+  assertLength('Pix key', pixKey, 1, BR_CODE_LIMITS.pixKey);
+  assertLength('receiver name', receiverName, 1, BR_CODE_LIMITS.receiverName);
+  assertLength('receiver city', receiverCity, 1, BR_CODE_LIMITS.receiverCity);
+  assertValidReceiverCity(receiverCity);
+
+  if (referenceLabel !== undefined) {
+    assertParsedReferenceLabel(referenceLabel);
+  }
+
+  if (description !== undefined) {
+    assertLength('description', description, 1, BR_CODE_LIMITS.description);
+  }
 
   return {
     pixKey,
