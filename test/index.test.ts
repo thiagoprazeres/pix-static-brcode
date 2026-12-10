@@ -128,6 +128,31 @@ describe('generateStaticBrCode', () => {
     expect(parsed.description).toHaveLength(62);
   });
 
+  it('fits an entire Unicode character in the last available description position', () => {
+    const payload = generateStaticBrCode({ ...BASE, pixKey: 'a'.repeat(72), description: '🔥x' });
+
+    expect(payload).toContain('2699');
+    expect(payload).toContain('0201🔥');
+    expect(parseStaticBrCode(payload).description).toBe('🔥');
+  });
+
+  it('limits a description by Unicode characters', () => {
+    expect(projectDescription(`${'x'.repeat(71)}🔥x`)).toBe(`${'x'.repeat(71)}🔥`);
+  });
+
+  it('uses a CRC over UTF-8 bytes for non-ASCII descriptions', () => {
+    const payload = generateStaticBrCode({
+      ...BASE,
+      receiverName: 'Teste',
+      receiverCity: 'Recife',
+      referenceLabel: 'abc',
+      description: 'Café',
+    });
+
+    expect(payload).toMatch(/6304575F$/);
+    expect(parseStaticBrCode(payload).description).toBe('Café');
+  });
+
   it('omits description when the Pix key leaves no room in Merchant Account Info', () => {
     const payload = generateStaticBrCode({
       ...BASE,

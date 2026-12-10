@@ -31,32 +31,33 @@ function field(id: string, value: string): string {
     throw new Error(`Invalid BR Code field id: "${id}". Field ids must have 2 digits.`);
   }
 
-  if (value.length === 0) {
+  const length = Array.from(value).length;
+  if (length === 0) {
     throw new Error(`Invalid BR Code field ${id}: value must not be empty.`);
   }
 
-  if (value.length > BR_CODE_LIMITS.tlvValue) {
+  if (length > BR_CODE_LIMITS.tlvValue) {
     throw new Error(
-      `Invalid BR Code field ${id}: value has ${value.length} characters, maximum is ${BR_CODE_LIMITS.tlvValue}.`,
+      `Invalid BR Code field ${id}: value has ${length} characters, maximum is ${BR_CODE_LIMITS.tlvValue}.`,
     );
   }
 
-  const length = value.length.toString().padStart(2, '0');
-  return `${id}${length}${value}`;
+  return `${id}${String(length).padStart(2, '0')}${value}`;
 }
 
-function parseField(payload: string, pos: number): { id: string; value: string; next: number } | null {
+function parseField(payload: string[], pos: number): { id: string; value: string; next: number } | null {
   if (pos + 4 > payload.length) return null;
-  const id = payload.slice(pos, pos + 2);
-  const len = parseInt(payload.slice(pos + 2, pos + 4), 10);
+  const id = payload.slice(pos, pos + 2).join('');
+  const len = parseInt(payload.slice(pos + 2, pos + 4).join(''), 10);
   if (isNaN(len) || pos + 4 + len > payload.length) return null;
-  return { id, value: payload.slice(pos + 4, pos + 4 + len), next: pos + 4 + len };
+  return { id, value: payload.slice(pos + 4, pos + 4 + len).join(''), next: pos + 4 + len };
 }
 
 function assertLength(fieldName: string, value: string, min: number, max: number): void {
-  if (value.length < min || value.length > max) {
+  const length = Array.from(value).length;
+  if (length < min || length > max) {
     throw new Error(
-      `Invalid ${fieldName}: value has ${value.length} characters, expected ${min}..${max}.`,
+      `Invalid ${fieldName}: value has ${length} characters, expected ${min}..${max}.`,
     );
   }
 }
@@ -119,7 +120,9 @@ export function projectCity(city: string): string {
  * generation it can be shortened further to keep Merchant Account Info <= 99.
  */
 export function projectDescription(description: string): string {
-  return description.trim().substring(0, BR_CODE_LIMITS.description);
+  return Array.from(description.trim().replace(/[\uD800-\uDFFF]/gu, '\uFFFD'))
+    .slice(0, BR_CODE_LIMITS.description)
+    .join('');
 }
 
 /**
@@ -174,10 +177,10 @@ function fitDescriptionToMerchantAccountInfo(baseMerchantAccountInfo: string, de
   const projected = projectDescription(description);
   if (!projected) return undefined;
 
-  const available = BR_CODE_LIMITS.tlvValue - baseMerchantAccountInfo.length - 4;
+  const available = BR_CODE_LIMITS.tlvValue - Array.from(baseMerchantAccountInfo).length - 4;
   if (available <= 0) return undefined;
 
-  return projected.substring(0, Math.min(projected.length, available));
+  return Array.from(projected).slice(0, available).join('');
 }
 
 function formatAmount(amount: number): string {
@@ -301,7 +304,7 @@ export function parseStaticBrCode(payload: string): ParsedBrCode {
     throw new Error('Invalid BR Code: CRC-16 checksum mismatch');
   }
 
-  const body = payload.slice(0, -4);
+  const body = Array.from(payload.slice(0, -4));
   let pixKey: string | undefined;
   let receiverName: string | undefined;
   let receiverCity: string | undefined;
@@ -317,9 +320,10 @@ export function parseStaticBrCode(payload: string): ParsedBrCode {
 
     if (f.id === '26') {
       // Merchant Account Info: parse sub-fields
+      const subFields = Array.from(f.value);
       let subPos = 0;
-      while (subPos < f.value.length) {
-        const sub = parseField(f.value, subPos);
+      while (subPos < subFields.length) {
+        const sub = parseField(subFields, subPos);
         if (!sub) break;
         subPos = sub.next;
         if (sub.id === '01') pixKey = sub.value;
@@ -333,9 +337,10 @@ export function parseStaticBrCode(payload: string): ParsedBrCode {
       receiverCity = f.value;
     } else if (f.id === '62') {
       // Additional Data Field: parse sub-field 05 (reference label)
+      const subFields = Array.from(f.value);
       let subPos = 0;
-      while (subPos < f.value.length) {
-        const sub = parseField(f.value, subPos);
+      while (subPos < subFields.length) {
+        const sub = parseField(subFields, subPos);
         if (!sub) break;
         subPos = sub.next;
         if (sub.id === '05') referenceLabel = sub.value;
